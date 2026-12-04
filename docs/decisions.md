@@ -20,3 +20,4 @@ Newest at the bottom. Each entry has a date (Pacific), who decided, and what. Re
 - **Moose:** The repo calls its owner "Moose", not by name.
 - **Moose:** The one-batch timeline in `docs/protocol.md` is correct.
 - **Moose:** Bench photos go in the repo, in `docs/photos/`.
+- **Moose (August bench photos):** Odd wells go in the first rack row. The even rack row is indented one slot. An empty rack row separates plate rows. This confirms the Robot's call above.
