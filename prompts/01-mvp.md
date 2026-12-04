@@ -9,13 +9,13 @@ The MVP has four parts, in this order: preparation, lysis, neutralization, and t
 ## What the page shows
 
 - A top-down view of one bench. Person 1 and Person 2 work at the same time, each on their own plate rows. Each person has a color.
-- Preparation plays first, in a few seconds. It shows tip prep (the full tip box, the spare tip box, and tips that move to every other plate column) and the labelling of the lysate tubes.
+- Preparation plays first, in a few seconds. It shows tip prep (the full tip box, the spare tip box, and tips that move to every other plate column), the labelling of the lysate tubes, and the filling of the lysis plate.
 - Each pipette carries 6 tips. Each pass is visible: pick up tips, aspirate, dispense, pipette mix, eject tips.
 - At neutralization, the pipette shows its volume display. The person turns it up before the pipette mix.
 - The liquid level and color in each well and each lysate tube change as liquid moves. Blue lysate turns yellow when the neutralization is complete.
 - Each plate row has a 2 min timer from lysis to neutralization. A timer turns red near its end.
 - The tip boxes lose tips as the pipettes use them.
-- A progress line for each person, for example: `Person 1 · Batch 1 of 2 · Neutralization · plate row C, even wells`.
+- A progress line for each person, for example: `Person 1 · Round 1 of 2 · Neutralization · plate row C, even wells`.
 
 The photos in `docs/photos/` show the real bench. Use them for the layout. `bench-older-setup.png` shows an older setup: the bench now has a reservoir, not a plate of neutralization buffer.
 

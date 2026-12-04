@@ -18,7 +18,7 @@ Newest at the bottom. Each entry has a date (Pacific), who decided, and what. Re
 - **Robot (call, Moose may change):** The page shows progress as a plain line, not ASCII art, because it runs in a browser. This follows the progress-bar rule in `~/Documents/CLAUDE.md`.
 - **Moose:** The repo is public, under the GitHub account `sol-et-stellae`.
 - **Moose:** The repo calls its owner "Moose", not by name.
-- **Moose:** The one-batch timeline in `docs/protocol.md` is correct.
+- **Moose:** The one-round timeline in `docs/protocol.md` is correct.
 - **Moose:** Bench photos go in the repo, in `docs/photos/`.
 - **Moose (August bench photos):** Odd wells go in the first rack row. The even rack row is indented one slot. An empty rack row separates plate rows. This confirms the Robot's call above.
 
@@ -31,3 +31,10 @@ Newest at the bottom. Each entry has a date (Pacific), who decided, and what. Re
 - **Moose:** A dry spin after the second wash removes the remaining ethanol.
 - **Moose:** The old name in the first commits can stay.
 - **Robot (call, Moose may change):** "Lysate tube" names the 2 mL tube, so that "capless tube" keeps one meaning (the 1.5 mL tube after the MVP).
+- **Moose:** Any person can fill the lysis plate. The simulation shows it, as part of preparation.
+- **Moose:** The odd and even passes of a plate row are not timed separately. One 2 min timer runs for each plate row.
+- **Moose:** The reservoir is a trough that sits directly on ice.
+- **Moose:** No photo that shows his name goes in the repo.
+- **Moose:** The culture plates are pelleted 15 min at 1,500 rcf, then shaken at 900 rpm, the day before. The simulation starts with the plates ready.
+- **Robot (Moose delegated the choice):** "Batch" is now "round", to match the bench labels.
+- **Moose:** Centrifuge speeds and times follow the Zyppy manual, Ver. 1.2.6, now summarized in `docs/protocol.md`.
