@@ -8,6 +8,7 @@ An animated simulation of a two-person, 96-sample Zyppy miniprep, for people in 
 
 - `docs/protocol.md`: the steps, volumes, timing and terms.
 - `docs/decisions.md`: what has been decided, with dates.
+- `docs/photos/`: photos of the real bench.
 - `prompts/01-mvp.md`: the prompt for Claude Fable 5.2 that builds the MVP.
 - `CLAUDE.md`: rules for any Claude session that works in this repo.
 
@@ -19,7 +20,7 @@ From this folder, start Claude Code with Fable 5.2:
 claude --model claude-fable-5-2
 ```
 
-Paste the contents of `prompts/01-mvp.md`, then attach the bench photos.
+Paste the contents of `prompts/01-mvp.md`. The bench photos are in `docs/photos/`.
 
 ## Run the simulation
 
