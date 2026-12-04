@@ -14,6 +14,7 @@ Each term names one thing only. Use these words in the code, the page and the do
 
 - **Person 1** works on plate rows A, C, E and G. **Person 2** works on plate rows B, D, F and H. Alternate plate rows keep the work even when the plate is not full.
 - **Pipette**: a 12-channel P1000 pipette. Each person has one. It always carries 6 tips, in every other position.
+- **P200 pipette**: a 12-channel P200 pipette. It fills the lysis plate. It is not "the pipette".
 - **Pass**: one movement of the pipette with its 6 tips. A pass serves the odd wells (1, 3, 5, 7, 9, 11) or the even wells (2, 4, 6, 8, 10, 12) of one plate row.
 - **Plate row**: one horizontal line of 12 wells on a 96-well plate, for example A1 to A12.
 - **Plate column**: one vertical line of 8 wells, for example A1 to H1.
@@ -64,7 +65,7 @@ Label one lysate tube for each sample with its well ("A1", "A2" …). Put the ly
 
 #### Fill the lysis plate
 
-Put 100 µL of 7X Lysis Buffer (blue) in each well that has a sample. Which pipette: ?
+Put 100 µL of 7X Lysis Buffer (blue) in each well that has a sample, with the P200 pipette. Number of tips: ?
 
 ### 2. Lysis
 
@@ -168,11 +169,11 @@ Other facts from the manual:
 
 - Kit step 1: the kit lyses LB culture directly. Moose pellets the cultures and resuspends them in 600 µL of PBS.
 - Kit steps 2–3: the kit mixes by inversion. Moose uses pipette mix, 6 samples at a time.
-- After kit step 9: Moose adds a dry spin. Time and speed: ?
-- Kit steps 10–11: elution liquid and volume: ? (An August note on the bench says "Added 50µL RT UPW", which may mean 50 µL of room-temperature ultrapure water.)
+- After kit step 9: Moose adds a dry spin at 16,000 ×g (rcf) for 1 min, to remove the remaining ethanol.
+- Kit steps 10–11: Moose elutes with ultrapure water (UPW). A Falcon tube of UPW waits in the bead bath (about 45–50 °C) until elution. Then he pours a few mL into a reservoir on the bench. Volume per column: ? (An August bench note says "Added 50µL RT UPW".)
+- Moose's observation (2026-12-04): the UPW probably loses much of its heat in the room-temperature reservoir.
 
 ## Open questions
 
-1. Which pipette fills the lysis plate with 100 µL of lysis buffer?
-2. The dry spin after the second wash: time and speed? (After the MVP.)
-3. Elution: what liquid, and how much? (After the MVP.)
+1. How many tips does the P200 pipette carry when it fills the lysis plate: 12, or 6 in every other position?
+2. How much UPW goes on each column at elution? (After the MVP.)

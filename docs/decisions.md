@@ -38,3 +38,6 @@ Newest at the bottom. Each entry has a date (Pacific), who decided, and what. Re
 - **Moose:** The culture plates are pelleted 15 min at 1,500 rcf, then shaken at 900 rpm, the day before. The simulation starts with the plates ready.
 - **Robot (Moose delegated the choice):** "Batch" is now "round", to match the bench labels.
 - **Moose:** Centrifuge speeds and times follow the Zyppy manual, Ver. 1.2.6, now summarized in `docs/protocol.md`.
+- **Moose:** A 12-channel P200 pipette fills the lysis plate.
+- **Moose:** The dry spin runs at 16,000 ×g (rcf) for 1 min.
+- **Moose:** Elution uses ultrapure water, warmed in the bead bath (about 45–50 °C).
