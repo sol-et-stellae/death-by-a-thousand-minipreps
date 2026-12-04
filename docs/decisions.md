@@ -16,3 +16,4 @@ Newest at the bottom. Each entry has a date (Pacific), who decided, and what. Re
 - **Hiro:** Keep every step, volume and time in data, so that a live guide with real-time timers can come later. Do not build the live guide yet.
 - **Robot (call, Hiro may change):** The tube rack fills odd wells first, and the even rack row is indented one slot.
 - **Robot (call, Hiro may change):** The page shows progress as a plain line, not ASCII art, because it runs in a browser. This follows the progress-bar rule in `~/Documents/CLAUDE.md`.
+- **Hiro:** The repo is public, under the GitHub account `sol-et-stellae`.
