@@ -9,7 +9,7 @@ Newest at the bottom. Each entry has a date (Pacific), who decided, and what. Re
 - **Moose:** Fable 5.2 builds the simulation, in Claude Code.
 - **Moose:** The MVP stops when the samples are in capless tubes. The later steps come later.
 - **Moose:** He builds the simulation by dictation, so the code must be modular. The page is always a work in progress.
-- **Moose:** Person 1 takes plate rows A–D. Person 2 takes plate rows E–H.
+- ~~**Moose:** Person 1 takes plate rows A–D. Person 2 takes plate rows E–H.~~ Replaced on 2026-12-04, below.
 - **Moose:** Show tip prep briefly, with the spare tip box.
 - **Moose:** Do not prescribe how to pipette mix. Do not write "mix strokes".
 - **Moose:** The bench now uses a reservoir of neutralization buffer, not a pre-filled plate. The first bench photo shows an older setup.
@@ -21,3 +21,13 @@ Newest at the bottom. Each entry has a date (Pacific), who decided, and what. Re
 - **Moose:** The one-batch timeline in `docs/protocol.md` is correct.
 - **Moose:** Bench photos go in the repo, in `docs/photos/`.
 - **Moose (August bench photos):** Odd wells go in the first rack row. The even rack row is indented one slot. An empty rack row separates plate rows. This confirms the Robot's call above.
+
+## 2026-12-04
+
+- **Moose:** Person 1 takes plate rows A, C, E and G. Person 2 takes B, D, F and H. Reason: a plate is not always full. With 49 samples (A1 to E1), A–D / E–H would give one person 1 sample and the other 48.
+- **Moose:** The neutralized lysate goes into labelled 2 mL lysate tubes, not 1.5 mL tubes. Labelling the lysate tubes is part of preparation.
+- **Moose:** Zyppy columns and EconoSpin columns both work.
+- **Moose:** Each person has their own centrifuge. Speeds and times follow the Zyppy kit protocol.
+- **Moose:** A dry spin after the second wash removes the remaining ethanol.
+- **Moose:** The old name in the first commits can stay.
+- **Robot (call, Moose may change):** "Lysate tube" names the 2 mL tube, so that "capless tube" keeps one meaning (the 1.5 mL tube after the MVP).

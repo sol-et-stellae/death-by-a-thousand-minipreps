@@ -2,7 +2,7 @@
 
 This file is the only source of values for the simulation. A value that is not here is unknown. Show it as "?" and do not guess.
 
-Source: Moose, 2026-12-03, unless a line says otherwise. Lines marked **UNVERIFIED** are the Robot's reading and need Moose's check.
+Source: Moose, 2026-12-03 and 2026-12-04, unless a line says otherwise. Lines marked **UNVERIFIED** are the Robot's reading and need Moose's check.
 
 ## The idea in one paragraph
 
@@ -12,12 +12,13 @@ Two people prepare 96 plasmid samples with the Zymo Zyppy Plasmid Miniprep Kit. 
 
 Each term names one thing only. Use these words in the code, the page and the docs.
 
-- **Person 1** works on plate rows A–D. **Person 2** works on plate rows E–H.
+- **Person 1** works on plate rows A, C, E and G. **Person 2** works on plate rows B, D, F and H. Alternate plate rows keep the work even when the plate is not full.
 - **Pipette**: a 12-channel P1000 pipette. Each person has one. It always carries 6 tips, in every other position.
 - **Pass**: one movement of the pipette with its 6 tips. A pass serves the odd wells (1, 3, 5, 7, 9, 11) or the even wells (2, 4, 6, 8, 10, 12) of one plate row.
 - **Plate row**: one horizontal line of 12 wells on a 96-well plate, for example A1 to A12.
 - **Plate column**: one vertical line of 8 wells, for example A1 to H1.
-- **Batch**: 2 plate rows, which is 24 samples. Each person does 2 batches.
+- **Batch**: 2 plate rows of one person, which is up to 24 samples. With a full plate, each person does 2 batches.
+- **Samples**: 1 to 96. They fill the plate along each plate row, from A1 to A12, then B1, and so on. Example: 49 samples fill A1 to D12, plus E1.
 - **Culture plate**: a 96-well deep-well plate. Each well holds 600 µL of cells, resuspended in PBS.
 - **Lysis plate**: a 96-well deep-well plate. Each well holds 100 µL of 7X Lysis Buffer (blue).
 - **Neutralization buffer**: Zyppy Neutralization Buffer (yellow).
@@ -26,21 +27,26 @@ Each term names one thing only. Use these words in the code, the page and the do
 - **Wide-orifice tip**: a P1000 tip with a wide opening.
 - **Tip box**: a box of tips. After tip prep, each tip box holds tips in every other plate column only.
 - **Spare tip box**: an empty tip box that receives tips during tip prep.
-- **Tube rack**: the blue rack for 1.5 mL tubes. The distance between its slots is the distance between every other channel of the pipette. A rack row has 12 slots.
-- **Capless tube**: a tube without a cap. Size: ? (Moose said 1.5 mL. An August bench label says "Lysis 2mL tubes".)
+- **Tube rack**: the blue rack for 1.5 mL tubes. The distance between its slots is the distance between every other channel of the pipette. A rack row has 12 slots. The orientation of the tube rack matters, because the slot distance must match the pipette.
+- **Lysate tube**: a 2 mL tube without a cap. It receives the neutralized lysate. Each lysate tube has a label with its well, for example "A1".
+- **Capless tube**: a 1.5 mL Eppendorf tube without a cap. It is used after the MVP.
 - **Capped tube**: a 1.5 mL Eppendorf tube with a cap.
 - **Pipette mix**: the person aspirates and dispenses in the same wells, to mix. Never write "mix strokes".
 
 ## Scope of the MVP
 
-The MVP has four parts. It stops when all 96 samples are in capless tubes in the tube racks.
+The MVP has four parts. It stops when all samples are in lysate tubes in the tube racks.
 
-1. Tip prep
+1. Preparation
 2. Lysis
 3. Neutralization
-4. Transfer to capless tubes
+4. Transfer to lysate tubes
 
-### 1. Tip prep (show it briefly)
+### 1. Preparation (show it briefly)
+
+Preparation has two tasks: tip prep, and labelling the lysate tubes.
+
+#### Tip prep
 
 A person does this by hand before the run. It takes a long time in real life. The simulation shows it in a few seconds.
 
@@ -49,6 +55,10 @@ A person does this by hand before the run. It takes a long time in real life. Th
 3. Result: two tip boxes. Each has tips in 6 plate columns, in every other position. Across a row of the box, the pipette picks up 6 tips.
 
 Tip prep is done for regular tips and for wide-orifice tips. The wide-orifice pattern is **UNVERIFIED**, but a pass of 6 tubes requires it.
+
+#### Label the lysate tubes
+
+Label one lysate tube for each sample with its well ("A1", "A2" …). Put the lysate tubes in the tube rack in the layout below.
 
 ### 2. Lysis
 
@@ -62,7 +72,7 @@ For each plate row, in 2 passes (odd wells, then even wells):
 
 Work fast. The lysis timer for the plate row starts at lysis.
 
-### 3. Neutralization, and 4. Transfer to capless tubes
+### 3. Neutralization, and 4. Transfer to lysate tubes
 
 These two parts are one continuous action with the same tips. For each plate row, in 2 passes:
 
@@ -71,13 +81,14 @@ These two parts are one continuous action with the same tips. For each plate row
 3. Dispense it into the lysis plate. The sample is now about 1050 µL.
 4. Turn the volume dial up to about 1050 µL with the thumb.
 5. Pipette mix. The blue lysate turns yellow when the neutralization is complete.
-6. Aspirate all of the sample and dispense it into 6 capless tubes in the tube rack.
+6. Aspirate all of the sample and dispense it into 6 lysate tubes in the tube rack.
 7. Eject the tips.
 
 ### Timing
 
 - Lysis to neutralization is exactly 2 min for each plate row.
-- Each plate row starts 60 s after the one before it. The 60 s gives time for neutralization, pipette mix and transfer to capless tubes.
+- Each plate row starts 60 s after the one before it, for the same person. The 60 s gives time for neutralization, pipette mix and transfer to lysate tubes.
+- The two people work at the same time, each on their own plate rows.
 
 One batch (confirmed by Moose, 2026-12-03):
 
@@ -96,6 +107,7 @@ One batch (confirmed by Moose, 2026-12-03):
 - Odd wells go in the first rack row, even wells in the second.
 - An empty rack row separates one plate row from the next.
 - Source: August bench photos, labelled "A·odd", "A·even", "C·odd", "C·even". Moose said any contiguous slots are fine.
+- Another layout is fine when it is needed to fit the tubes on one tube rack. The slot distance must still match the pipette. (Moose, 2026-12-04, about a photo where plate rows E and G sit differently.)
 
 ### Pipette mix
 
@@ -107,11 +119,12 @@ For reference only, not for the page: Moose's own rule of thumb is 10 times, at 
 
 Moose described these steps on 2026-12-03. Values and order are not complete.
 
-- The centrifuge has a 24-place rotor. It holds capless tubes with silica columns in them.
-- Columns: the August photos show EconoSpin columns in 2 mL collection tubes, 12 in one rack row, one rack row per plate row. Moose earlier said "zymo column". Which one: ?
-- The August photos show two centrifuges on the bench: an Eppendorf 5420 and an Eppendorf 5424.
+- Each person has their own centrifuge with a 24-place rotor: an Eppendorf 5420 and an Eppendorf 5424 (August photos). It holds capless tubes with silica columns in them.
+- Centrifuge speeds and times: follow the Zyppy kit protocol. Values: ? (The kit protocol is not in this repo yet.)
+- Columns: Zyppy columns or EconoSpin columns. Either works. EconoSpin columns cost less. The August photos show EconoSpin columns in 2 mL collection tubes, 12 in one rack row, one rack row per plate row.
 - Washes: Moose uses a Combitip repeater pipette. He opens the centrifuge, dispenses into one column with one hand, and turns the rotor 1/24 of a turn with the other hand. He does this 24 times. No tube leaves the rotor.
 - Flow-through: Moose removes it with a vacuum line. A pipette tip, partly cut off to make it wider, is jammed in the end of the line. He lifts each column briefly out of its tube in the centrifuge and aspirates the flow-through by hand.
+- After the second wash, a dry spin removes the remaining ethanol.
 - The last step uses capped tubes. ("I think", Moose.)
 - The other steps, volumes and times: ?
 
@@ -120,7 +133,4 @@ Moose described these steps on 2026-12-03. Values and order are not complete.
 1. Who fills the lysis plate with 100 µL of lysis buffer, and when? Does the simulation show it?
 2. Within one plate row, are the odd pass and the even pass timed separately? Or does the 2 min count from the first pass?
 3. Is the reservoir a trough? What does it sit in on the ice?
-4. Does each person have their own centrifuge? (The August photos show two. This matters after the MVP.)
-5. Are the capless tubes 1.5 mL or 2 mL?
-6. In August, one person took plate rows A, C, E and G (alternate rows), in rounds of 2 plate rows. The current decision is A–D and E–H. Does the simulation keep A–D and E–H?
-7. Moose's bench labels say "round" ("Round 1", "on deck"). This file says "batch". Rename batch to round?
+4. Moose's bench labels say "round" ("Round 1", "on deck"). This file says "batch". Rename batch to round?
