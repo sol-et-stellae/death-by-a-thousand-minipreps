@@ -4,18 +4,18 @@ Read `docs/protocol.md` before you start. It gives the steps, the volumes, the t
 
 ## Scope
 
-The MVP has four parts, in this order: tip prep, lysis, neutralization, and transfer to capless tubes. It stops when all 96 samples are in capless tubes in the tube racks. Do not build the later steps.
+The MVP has four parts, in this order: preparation, lysis, neutralization, and transfer to lysate tubes. It stops when all samples are in lysate tubes in the tube racks. Do not build the later steps.
 
 ## What the page shows
 
-- A top-down view of one bench. Person 1 and Person 2 work at the same time, each on their own half of the plate. Each person has a color.
-- Tip prep plays first, in a few seconds. It shows the full tip box, the spare tip box, and tips that move to every other plate column.
+- A top-down view of one bench. Person 1 and Person 2 work at the same time, each on their own plate rows. Each person has a color.
+- Preparation plays first, in a few seconds. It shows tip prep (the full tip box, the spare tip box, and tips that move to every other plate column), the labelling of the lysate tubes, and the filling of the lysis plate.
 - Each pipette carries 6 tips. Each pass is visible: pick up tips, aspirate, dispense, pipette mix, eject tips.
 - At neutralization, the pipette shows its volume display. The person turns it up before the pipette mix.
-- The liquid level and color in each well and each capless tube change as liquid moves. Blue lysate turns yellow when the neutralization is complete.
+- The liquid level and color in each well and each lysate tube change as liquid moves. Blue lysate turns yellow when the neutralization is complete.
 - Each plate row has a 2 min timer from lysis to neutralization. A timer turns red near its end.
 - The tip boxes lose tips as the pipettes use them.
-- A progress line for each person, for example: `Person 1 · Batch 1 of 2 · Neutralization · plate row B, even wells`.
+- A progress line for each person, for example: `Person 1 · Round 1 of 2 · Neutralization · plate row C, even wells`.
 
 The photos in `docs/photos/` show the real bench. Use them for the layout. `bench-older-setup.png` shows an older setup: the bench now has a reservoir, not a plate of neutralization buffer.
 
@@ -23,7 +23,8 @@ The photos in `docs/photos/` show the real bench. Use them for the layout. `benc
 
 - Play, pause, step forward and step back.
 - Speed: 1×, 2×, 5× and 10×.
-- Jump to a part: tip prep, lysis, neutralization or transfer.
+- Jump to a part: preparation, lysis, neutralization or transfer.
+- Number of samples: 1 to 96. The default is 96. The plate fills as `docs/protocol.md` describes, and the page shows only the wells, tubes and tips that the samples need.
 
 ## Code
 
@@ -34,7 +35,7 @@ The photos in `docs/photos/` show the real bench. Use them for the layout. `benc
 
 ## Checks
 
-- Write a test that runs the schedule without a browser. It checks two rules: each plate row has exactly 2 min from lysis to neutralization, and each plate row starts 60 s after the one before it.
+- Write a test that runs the schedule without a browser. It checks two rules: each plate row has exactly 2 min from lysis to neutralization, and each plate row starts 60 s after the one before it for the same person. Run it for 96 samples and for 49 samples.
 - Run the test. In your report, say what the test shows and what only a person in a browser can confirm.
 
 ## When you finish
