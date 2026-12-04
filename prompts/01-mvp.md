@@ -17,7 +17,7 @@ The MVP has four parts, in this order: tip prep, lysis, neutralization, and tran
 - The tip boxes lose tips as the pipettes use them.
 - A progress line for each person, for example: `Person 1 · Batch 1 of 2 · Neutralization · plate row B, even wells`.
 
-The photos that I attach show the real bench. Use them for the layout. The first photo shows an older setup: the bench now has a reservoir, not a plate of neutralization buffer.
+The photos in `docs/photos/` show the real bench. Use them for the layout. `bench-older-setup.png` shows an older setup: the bench now has a reservoir, not a plate of neutralization buffer.
 
 ## Controls
 
